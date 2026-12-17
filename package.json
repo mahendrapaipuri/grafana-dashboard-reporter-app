@@ -9,7 +9,7 @@
   "scripts": {
     "build": "webpack -c ./.config/webpack/webpack.config.ts --env production",
     "build:plugin": "yarn install --pure-lockfile && yarn build && mage -v",
-    "package": "yarn build:plugin && zip -r mahendrapaipuri-dashboardreporter-app.zip",
+    "package": "yarn build:plugin && mv dist mahendrapaipuri-dashboardreporter-app && zip -r mahendrapaipuri-dashboardreporter-app.zip mahendrapaipuri-dashboardreporter-app",
     "dev": "webpack -w -c ./.config/webpack/webpack.config.ts --env development",
     "e2e:update": "playwright test --update-screenshots",
     "e2e": "playwright test",
@@ -107,12 +107,14 @@
     "string-width": "^4.2.0",
     "wrap-ansi": "^7.0.0",
     "rxjs": "~7.8.1",
-    "tar": "^7.5.19",
+    "tar": "^8.0.0",
     "glob": "~13.0.0",
     "serialize-javascript": "~7.0.7",
-    "ws": "^8.21.0",
+    "ws": "^8.23.0",
     "js-yaml": "^4.3.2",
     "fast-uri": "^3.1.9",
-    "nanoid": "^5.1.6"
+    "nanoid": "^5.1.6",
+    "websocket-driver": "^0.8.0",
+    "cross-spawn": "^7.1.0"
   }
 }
