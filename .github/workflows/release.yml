@@ -15,6 +15,6 @@ jobs:
       - uses: actions/checkout@v7
       - uses: grafana/plugin-actions/build-plugin@e7022755532ccbdcd470c999be9155e7d257dd8a # commit of 2024-07-08
         with:
-          go-version: '1.26'
+          go-version: '1.27'
           node-version: '22'
           policy_token: '' # We cannot sign plugin as it will not be published in grafana catalog
